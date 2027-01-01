@@ -39,13 +39,18 @@ function showResult(questions, submission, result) {
   const status = el("p", { textContent: "Natijangizni adminga yuborasizmi?" });
   const send = el("button", { type: "button", textContent: "Adminga yuborish" });
   const skip = el("button", { type: "button", className: "plain", textContent: "Yubormaslik" });
-  const again = el("button", { type: "button", className: "plain", textContent: "Yana test yechish", hidden: true });
-  again.onclick = restart;
+  const again = el("button", { type: "button", textContent: `Yana test yechish (${result.level} daraja)` });
+  again.onclick = async () => {
+    again.disabled = true;
+    const { answers, init_data, ...student } = submission;
+    await startTest({ ...student, level: result.level });
+  };
+  const home = el("button", { type: "button", className: "plain", textContent: "Boshqa fan tanlash" });
+  home.onclick = restart;
 
   const done = (text) => {
     status.textContent = text;
     send.hidden = skip.hidden = true;
-    again.hidden = false;
   };
   skip.onclick = () => done("Natija yuborilmadi.");
   send.onclick = async () => {
@@ -72,7 +77,7 @@ function showResult(questions, submission, result) {
   });
 
   quiz.replaceChildren(
-    el("div", { className: "card result" }, ring, el("h2", { textContent: `Darajangiz: ${result.level}` }), status, send, skip, again),
+    el("div", { className: "card result" }, ring, el("h2", { textContent: `Darajangiz: ${result.level}` }), status, send, skip, again, home),
     ...review,
   );
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -126,12 +131,18 @@ $("nextBtn").onclick = async () => {
     show("Ism, familiya va telefon raqamni to'liq kiriting.");
     return;
   }
+  await startTest(student);
+};
+
+async function startTest(student) {
   try {
-    const res = await fetch(`/api/questions?subject=${encodeURIComponent(student.subject)}`);
+    const query = new URLSearchParams({ subject: student.subject });
+    if (student.level) query.set("level", student.level);
+    const res = await fetch(`/api/questions?${query}`);
     const body = await res.json();
     if (!res.ok) throw new Error(body.detail);
     render(body, student);
   } catch (error) {
     show(error.message);
   }
-};
+}

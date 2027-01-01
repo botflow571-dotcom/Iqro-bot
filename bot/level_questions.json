@@ -1,0 +1,2466 @@
+{
+ "O'zbekiston tarixi": {
+  "Boshlang'ich": [
+   {
+    "q": "Somoniylar davlatining poytaxti qaysi shahar bo'lgan?",
+    "options": [
+     "Urganch",
+     "Marv",
+     "Buxoro",
+     "Samarqand"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "\"Temur tuzuklari\" kimga nisbat beriladi?",
+    "options": [
+     "Alisher Navoiy",
+     "Bobur",
+     "Amir Temur",
+     "Mirzo Ulug'bek"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Alisher Navoiy qaysi shaharda tug'ilgan?",
+    "options": [
+     "Balx",
+     "Hirot",
+     "Buxoro",
+     "Samarqand"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Xorazmshohlar davlatining poytaxti qaysi shahar edi?",
+    "options": [
+     "Termiz",
+     "Nasaf",
+     "Urganch",
+     "Marv"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Boburiylar davlati qayerda tashkil topgan?",
+    "options": [
+     "Xitoyda",
+     "Hindistonda",
+     "Eronda",
+     "Misrda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "O'zbekiston BMTga qaysi yilda a'zo bo'lgan?",
+    "options": [
+     "1993",
+     "1995",
+     "1992",
+     "1991"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Toshkentda kuchli zilzila qaysi yilda bo'lgan?",
+    "options": [
+     "1948",
+     "1976",
+     "1984",
+     "1966"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "O'zbekiston davlat madhiyasi she'rining muallifi kim?",
+    "options": [
+     "Hamid Olimjon",
+     "G'afur G'ulom",
+     "Erkin Vohidov",
+     "Abdulla Oripov"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "\"Avesto\" qaysi din bilan bog'liq?",
+    "options": [
+     "Moniylik",
+     "Islom",
+     "Zardushtiylik",
+     "Buddaviylik"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Registon maydoni qaysi shaharda?",
+    "options": [
+     "Buxoro",
+     "Qo'qon",
+     "Xiva",
+     "Samarqand"
+    ],
+    "answer": 3
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "Amir Temur To'xtamishxon ustidan hal qiluvchi g'alabani qaysi yilda qozongan?",
+    "options": [
+     "1395",
+     "1402",
+     "1370",
+     "1405"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Anqara jangida Amir Temur kimni yenggan?",
+    "options": [
+     "Husayn Boyqaro",
+     "To'xtamishxon",
+     "Sulton Barquq",
+     "Sulton Boyazid I"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Qo'qon xonligi qaysi yilda tugatilgan?",
+    "options": [
+     "1876",
+     "1865",
+     "1868",
+     "1873"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Rus qo'shinlari Toshkentni qaysi yilda egallagan?",
+    "options": [
+     "1865",
+     "1868",
+     "1873",
+     "1853"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Andijon qo'zg'oloni (Dukchi Eshon boshchiligida) qaysi yilda bo'lgan?",
+    "options": [
+     "1916",
+     "1905",
+     "1898",
+     "1892"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan?",
+    "options": [
+     "1991",
+     "1992",
+     "1990",
+     "1989"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Buxoro amirligida hukmronlik qilgan sulola qaysi?",
+    "options": [
+     "Shayboniylar",
+     "Minglar",
+     "Mang'itlar",
+     "Qo'ng'irotlar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Xiva xonligida XIX asrda qaysi sulola hukmronlik qilgan?",
+    "options": [
+     "Mang'itlar",
+     "Qo'ng'irotlar",
+     "Minglar",
+     "Ashtarxoniylar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Muqanna qo'zg'oloni kimlarga qarshi bo'lgan?",
+    "options": [
+     "Mo'g'ullarga",
+     "Yunonlarga",
+     "Arab xalifaligiga",
+     "Xitoyliklarga"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Spitamen kimga qarshi kurashgan?",
+    "options": [
+     "Chingizxonga",
+     "Kir II ga",
+     "Doro I ga",
+     "Iskandar Zulqarnaynga"
+    ],
+    "answer": 3
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "Dandanakon jangi qaysi yilda bo'lgan?",
+    "options": [
+     "1017",
+     "999",
+     "1040",
+     "1071"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Somoniylar davlati qaysi yilda qulagan?",
+    "options": [
+     "874",
+     "1005",
+     "1040",
+     "999"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Mahmud Tarobiy qo'zg'oloni qaysi yilda bo'lgan?",
+    "options": [
+     "1365",
+     "1273",
+     "1220",
+     "1238"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Ulug'bek madrasasining Samarqanddagi qurilishi qaysi yillarga to'g'ri keladi?",
+    "options": [
+     "1428–1429",
+     "1447–1449",
+     "1417–1420",
+     "1399–1404"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "\"Jang loy\" qaysi yilda bo'lgan?",
+    "options": [
+     "1360",
+     "1370",
+     "1376",
+     "1365"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Shayboniyxon qaysi jangda halok bo'lgan?",
+    "options": [
+     "Saripul jangida",
+     "Marv jangida",
+     "G'ijduvon jangida",
+     "Panipat jangida"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Bobur Panipat jangida qaysi yilda g'alaba qozongan?",
+    "options": [
+     "1512",
+     "1526",
+     "1530",
+     "1504"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Turkiston muxtoriyati qaysi shaharda e'lon qilingan?",
+    "options": [
+     "Qo'qonda",
+     "Andijonda",
+     "Toshkentda",
+     "Samarqandda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "O'zbekiston SSR qaysi yilda tashkil etilgan?",
+    "options": [
+     "1917",
+     "1920",
+     "1929",
+     "1924"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kushon podshosi Kanishka davlatida qaysi din keng tarqalgan?",
+    "options": [
+     "Buddaviylik",
+     "Yahudiylik",
+     "Islom",
+     "Xristianlik"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Jahon tarixi": {
+  "Boshlang'ich": [
+   {
+    "q": "Ehromlar qaysi mamlakatda joylashgan?",
+    "options": [
+     "Eronda",
+     "Gretsiyada",
+     "Misrda",
+     "Hindistonda"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Rim shahri afsonaga ko'ra kim tomonidan asos solingan?",
+    "options": [
+     "Neron",
+     "Avgust",
+     "Romul",
+     "Sezar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Amerikani 1492-yilda kim kashf etgan?",
+    "options": [
+     "Vasko da Gama",
+     "Magellan",
+     "Xristofor Kolumb",
+     "Jeyms Kuk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Qog'oz ilk bor qayerda ixtiro qilingan?",
+    "options": [
+     "Hindistonda",
+     "Yunonistonda",
+     "Misrda",
+     "Xitoyda"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Demokratiya qaysi shaharda vujudga kelgan?",
+    "options": [
+     "Rimda",
+     "Spartada",
+     "Bobilda",
+     "Afinada"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Xammurapi qonunlari qaysi davlatga tegishli?",
+    "options": [
+     "Ossuriya",
+     "Bobil",
+     "Fors",
+     "Misr"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Vikinglar asosan qayerdan chiqqan?",
+    "options": [
+     "Bolqondan",
+     "Italiyadan",
+     "Skandinaviyadan",
+     "Ispaniyadan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "AQSHning birinchi prezidenti kim?",
+    "options": [
+     "Benjamin Franklin",
+     "Avraam Linkoln",
+     "Jorj Vashington",
+     "Tomas Jefferson"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Birlashgan Millatlar Tashkiloti qaysi yilda tuzilgan?",
+    "options": [
+     "1919",
+     "1945",
+     "1939",
+     "1955"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Napoleon qaysi davlat imperatori bo'lgan?",
+    "options": [
+     "Angliya",
+     "Rossiya",
+     "Fransiya",
+     "Avstriya"
+    ],
+    "answer": 2
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "Konstantinopol turklar tomonidan qaysi yilda olingan?",
+    "options": [
+     "1204",
+     "1389",
+     "1492",
+     "1453"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "AQSH Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan?",
+    "options": [
+     "1812",
+     "1789",
+     "1783",
+     "1776"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Reformatsiyani boshlab bergan shaxs kim?",
+    "options": [
+     "Ignatiy Loyola",
+     "Erazm Rotterdamskiy",
+     "Martin Lyuter",
+     "Jan Kalvin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Buyuk Erkinlik Xartiyasi qaysi yilda qabul qilingan?",
+    "options": [
+     "1066",
+     "1337",
+     "1265",
+     "1215"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Yuz yillik urush qaysi davlatlar o'rtasida bo'lgan?",
+    "options": [
+     "Fransiya va Germaniya",
+     "Angliya va Shotlandiya",
+     "Angliya va Fransiya",
+     "Ispaniya va Portugaliya"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Napoleon Vaterloo jangida qaysi yilda mag'lub bo'lgan?",
+    "options": [
+     "1805",
+     "1812",
+     "1815",
+     "1821"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Dunyo bo'ylab birinchi ekspeditsiyani kim boshlagan?",
+    "options": [
+     "Kolumb",
+     "Dreyk",
+     "Vasko da Gama",
+     "Magellan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "AQSHda Fuqarolar urushi qaysi yillarda bo'lgan?",
+    "options": [
+     "1870–1874",
+     "1861–1865",
+     "1848–1852",
+     "1812–1815"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Germaniyani \"temir va qon\" siyosati bilan birlashtirgan kim?",
+    "options": [
+     "Vilgelm II",
+     "Bismark",
+     "Garibaldi",
+     "Meternix"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Meydzi islohotlari qaysi mamlakatda o'tkazilgan?",
+    "options": [
+     "Yaponiyada",
+     "Siamda",
+     "Xitoyda",
+     "Koreyada"
+    ],
+    "answer": 0
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "Verden shartnomasi qaysi yilda tuzilgan?",
+    "options": [
+     "800",
+     "843",
+     "1054",
+     "962"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Vestfaliya tinchligi qaysi urushga yakun yasagan?",
+    "options": [
+     "O'ttiz yillik urushga",
+     "Shimoliy urushga",
+     "Yetti yillik urushga",
+     "Yuz yillik urushga"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Vestfaliya tinchligi qaysi yilda tuzilgan?",
+    "options": [
+     "1701",
+     "1618",
+     "1648",
+     "1763"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Vena kongressi qaysi yillarda o'tgan?",
+    "options": [
+     "1814–1815",
+     "1804–1805",
+     "1848–1849",
+     "1830–1831"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Versal shartnomasi qaysi yilda imzolangan?",
+    "options": [
+     "1920",
+     "1919",
+     "1918",
+     "1922"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Angliyada \"Shonli inqilob\" qaysi yilda bo'lgan?",
+    "options": [
+     "1688",
+     "1649",
+     "1642",
+     "1660"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Puatye yaqinida 732-yilda arablarni kim to'xtatgan?",
+    "options": [
+     "Pipin Pakana",
+     "Xlodvig",
+     "Karl Martell",
+     "Buyuk Karl"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Karfagen qaysi yilda vayron qilingan?",
+    "options": [
+     "Mil. avv. 202-yilda",
+     "Mil. avv. 216-yilda",
+     "Mil. avv. 146-yilda",
+     "Mil. avv. 44-yilda"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Sharqiy va G'arbiy cherkov rasman qaysi yilda ajralgan?",
+    "options": [
+     "1054",
+     "395",
+     "1096",
+     "1204"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marafon jangi qaysi yilda bo'lgan?",
+    "options": [
+     "Mil. avv. 490-yilda",
+     "Mil. avv. 338-yilda",
+     "Mil. avv. 480-yilda",
+     "Mil. avv. 431-yilda"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Ona tili": {
+  "Boshlang'ich": [
+   {
+    "q": "Qaysi so'z sifat?",
+    "options": [
+     "Daftar",
+     "Uchta",
+     "Yashil",
+     "O'qidi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "\"Maktab\" so'zida nechta bo'g'in bor?",
+    "options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Atoqli otni toping.",
+    "options": [
+     "Toshkent",
+     "shahar",
+     "daryo",
+     "o'quvchi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "So'roq gap oxiriga nima qo'yiladi?",
+    "options": [
+     "So'roq belgisi",
+     "Nuqta",
+     "Vergul",
+     "Tire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"Tez\" so'zining antonimi qaysi?",
+    "options": [
+     "Ildam",
+     "Shiddatli",
+     "Sekin",
+     "Chaqqon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Qaysi so'z ravish?",
+    "options": [
+     "Daraxt",
+     "Kecha",
+     "Yozmoq",
+     "Oq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"Men kitob o'qidim\" gapida ega qaysi?",
+    "options": [
+     "o'qidim",
+     "Men",
+     "kitob",
+     "ega yo'q"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Lotin yozuviga asoslangan o'zbek alifbosida \"o'\" va \"g'\" bilan birga nechta harf va harflar birikmasi bor?",
+    "options": [
+     "29",
+     "32",
+     "26",
+     "35"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qaysi so'zda egalik qo'shimchasi bor?",
+    "options": [
+     "kitobda",
+     "kitoblar",
+     "kitobim",
+     "kitobga"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "\"Yuz\" so'zining turli ma'nolarda kelishi qaysi hodisa?",
+    "options": [
+     "Omonimlik",
+     "Paronimlik",
+     "Antonimlik",
+     "Sinonimlik"
+    ],
+    "answer": 0
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "O'zbek tilida nechta kelishik bor?",
+    "options": [
+     "4",
+     "7",
+     "5",
+     "6"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "\"-ning\" qaysi kelishik qo'shimchasi?",
+    "options": [
+     "Qaratqich",
+     "Tushum",
+     "Jo'nalish",
+     "Chiqish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"-ni\" qaysi kelishik qo'shimchasi?",
+    "options": [
+     "Bosh",
+     "Qaratqich",
+     "Tushum",
+     "O'rin-payt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Paronim so'zlar juftini toping.",
+    "options": [
+     "asr – asir",
+     "oq – qora",
+     "katta – ulkan",
+     "ot (hayvon) – ot (ism)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qaysi biri yordamchi so'z turkumi?",
+    "options": [
+     "Bog'lovchi",
+     "Olmosh",
+     "Ravish",
+     "Son"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"Ko'ngli ochiq\" iborasi nimani bildiradi?",
+    "options": [
+     "Kasal",
+     "Xafa",
+     "Samimiy",
+     "Ochko'z"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Qaysi so'z yasama?",
+    "options": [
+     "bolalar",
+     "ishchi",
+     "kitobni",
+     "daraxt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"Kim?\" so'rog'i qaysi so'z turkumiga oid?",
+    "options": [
+     "Ot",
+     "Olmosh",
+     "Sifat",
+     "Yuklama"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kesim odatda gapning qayerida keladi?",
+    "options": [
+     "Oxirida",
+     "Boshida",
+     "Egadan oldin",
+     "Aniqlovchidan oldin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"Va\" so'zi qanday bog'lovchi?",
+    "options": [
+     "Biriktiruv bog'lovchisi",
+     "Zidlov bog'lovchisi",
+     "Sabab bog'lovchisi",
+     "Ayiruv bog'lovchisi"
+    ],
+    "answer": 0
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "\"Lekin\" qaysi bog'lovchi turiga kiradi?",
+    "options": [
+     "Ayiruv",
+     "Zidlov",
+     "Aniqlov",
+     "Biriktiruv"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"-gach\" qo'shimchasi fe'lning qaysi shaklini yasaydi?",
+    "options": [
+     "Ravishdosh",
+     "Harakat nomi",
+     "Buyruq mayli",
+     "Sifatdosh"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"-gan\" qo'shimchali \"o'qigan bola\" birikmasidagi \"o'qigan\" qaysi shakl?",
+    "options": [
+     "Shart mayli",
+     "Sifatdosh",
+     "Ravishdosh",
+     "Harakat nomi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"O'qimoq\" so'zining \"o'qitmoq\" shakli qaysi nisbat?",
+    "options": [
+     "Orttirma nisbat",
+     "Majhul nisbat",
+     "O'zlik nisbat",
+     "Birgalik nisbat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "\"Yuvindi (u o'zini yuvdi)\" — \"yuvinmoq\" qaysi nisbatda?",
+    "options": [
+     "Orttirma",
+     "Birgalik",
+     "Majhul",
+     "O'zlik"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Gapning ikkinchi darajali bo'lagini toping.",
+    "options": [
+     "Ega",
+     "Kesim",
+     "Aniqlovchi",
+     "Undalma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "\"Boshi osmonga yetdi\" iborasining ma'nosi nima?",
+    "options": [
+     "G'azablandi",
+     "Juda xursand bo'ldi",
+     "Charchadi",
+     "Boyib ketdi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"Tilshunoslikning so'z boyligini o'rganuvchi bo'limi\" qaysi?",
+    "options": [
+     "Leksikologiya",
+     "Fonetika",
+     "Sintaksis",
+     "Morfologiya"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gap bo'laklari va gaplarni o'rganuvchi bo'lim qaysi?",
+    "options": [
+     "Orfoepiya",
+     "Sintaksis",
+     "Morfologiya",
+     "Leksikologiya"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "\"Do'stim, yordam ber\" gapida \"do'stim\" qanday bo'lak?",
+    "options": [
+     "Ega",
+     "To'ldiruvchi",
+     "Kirish so'z",
+     "Undalma"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Fizika": {
+  "Boshlang'ich": [
+   {
+    "q": "Uzunlikning SI birligi nima?",
+    "options": [
+     "Metr",
+     "Sekund",
+     "Kilogramm",
+     "Amper"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Massaning SI birligi nima?",
+    "options": [
+     "Gramm",
+     "Tonna",
+     "Kilogramm",
+     "Nyuton"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Harorat qaysi asbob bilan o'lchanadi?",
+    "options": [
+     "Dinamometr",
+     "Barometr",
+     "Spidometr",
+     "Termometr"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kuch qaysi asbob bilan o'lchanadi?",
+    "options": [
+     "Manometr",
+     "Dinamometr",
+     "Areometr",
+     "Ampermetr"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "36 km/soat necha m/s ga teng?",
+    "options": [
+     "100",
+     "10",
+     "36",
+     "3,6"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "5 m/s tezlikda 20 s da qancha yo'l bosiladi?",
+    "options": [
+     "25 m",
+     "200 m",
+     "100 m",
+     "4 m"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Suv necha °C da muzlaydi?",
+    "options": [
+     "32",
+     "−10",
+     "100",
+     "0"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Elektr kuchlanish birligi nima?",
+    "options": [
+     "Vatt",
+     "Amper",
+     "Volt",
+     "Om"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Qarshilik birligi nima?",
+    "options": [
+     "Genri",
+     "Volt",
+     "Om",
+     "Kulon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Tovush qaysi muhitda tarqalmaydi?",
+    "options": [
+     "Vakuumda",
+     "Havoda",
+     "Suvda",
+     "Temirda"
+    ],
+    "answer": 0
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "Massasi 2 kg jismga 10 N kuch ta'sir etsa, tezlanish qancha?",
+    "options": [
+     "12 m/s²",
+     "5 m/s²",
+     "0,2 m/s²",
+     "20 m/s²"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kinetik energiya formulasi qaysi?",
+    "options": [
+     "mgh",
+     "mv²/2",
+     "mv",
+     "ma"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Massasi 3 kg jism 10 m balandlikda. Potensial energiyasi qancha (g = 10 m/s²)?",
+    "options": [
+     "150 J",
+     "3000 J",
+     "30 J",
+     "300 J"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kuchlanish 12 V, qarshilik 4 Om. Tok kuchi qancha?",
+    "options": [
+     "8 A",
+     "48 A",
+     "3 A",
+     "0,33 A"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Kuchlanish 220 V, tok 2 A. Quvvat qancha?",
+    "options": [
+     "110 W",
+     "222 W",
+     "880 W",
+     "440 W"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Bosim formulasi qaysi?",
+    "options": [
+     "p = m/V",
+     "p = S/F",
+     "p = F·S",
+     "p = F/S"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Impuls formulasi qaysi?",
+    "options": [
+     "p = mv",
+     "p = mv²",
+     "p = ma",
+     "p = F/t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Davri 0,5 s bo'lgan tebranish chastotasi qancha?",
+    "options": [
+     "1 Hz",
+     "2 Hz",
+     "0,5 Hz",
+     "5 Hz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Ketma-ket ulangan 3 Om va 6 Om qarshilikning umumiy qiymati?",
+    "options": [
+     "2 Om",
+     "18 Om",
+     "3 Om",
+     "9 Om"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Arximed kuchi formulasi qaysi?",
+    "options": [
+     "F = ρgV",
+     "F = mv",
+     "F = kx",
+     "F = ma"
+    ],
+    "answer": 0
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "Parallel ulangan 3 Om va 6 Om qarshilikning umumiy qiymati?",
+    "options": [
+     "2 Om",
+     "9 Om",
+     "4,5 Om",
+     "3 Om"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jism tinch holatdan 2 m/s² bilan 5 s harakatlandi. Yo'l qancha?",
+    "options": [
+     "20 m",
+     "50 m",
+     "25 m",
+     "10 m"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "20 m/s tezlik bilan tik yuqoriga otilgan jism qancha balandlikka chiqadi (g = 10 m/s²)?",
+    "options": [
+     "200 m",
+     "10 m",
+     "20 m",
+     "40 m"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "To'lqin uzunligi 2 m, chastotasi 170 Hz. Tezligi qancha?",
+    "options": [
+     "340 m/s",
+     "170 m/s",
+     "172 m/s",
+     "85 m/s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ideal gazda izotermik jarayonda hajm 2 marta kamaysa, bosim?",
+    "options": [
+     "4 marta ortadi",
+     "2 marta kamayadi",
+     "o'zgarmaydi",
+     "2 marta ortadi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Issiqlik mashinasi 100 J olib, 60 J qaytaradi. FIK qancha?",
+    "options": [
+     "66 %",
+     "100 %",
+     "60 %",
+     "40 %"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kondensator sig'imining birligi nima?",
+    "options": [
+     "Genri",
+     "Tesla",
+     "Farada",
+     "Veber"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Magnit induksiyasi birligi nima?",
+    "options": [
+     "Tesla",
+     "Genri",
+     "Veber",
+     "Farada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Foton energiyasi formulasi qaysi?",
+    "options": [
+     "E = qU²",
+     "E = mgh",
+     "E = hν",
+     "E = kx²/2"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Yarim yemirilish davri 2 soat bo'lgan moddadan 6 soatdan keyin qancha qismi qoladi?",
+    "options": [
+     "1/3",
+     "1/8",
+     "1/6",
+     "1/4"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Algebra": {
+  "Boshlang'ich": [
+   {
+    "q": "15 + 27 nechaga teng?",
+    "options": [
+     "42",
+     "52",
+     "41",
+     "32"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "9 · 6 nechaga teng?",
+    "options": [
+     "54",
+     "63",
+     "45",
+     "56"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "x + 5 = 12 bo'lsa, x = ?",
+    "options": [
+     "8",
+     "5",
+     "17",
+     "7"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "100 ning yarmi nechaga teng?",
+    "options": [
+     "20",
+     "200",
+     "25",
+     "50"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "−3 + 8 nechaga teng?",
+    "options": [
+     "5",
+     "−5",
+     "11",
+     "−11"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2³ nechaga teng?",
+    "options": [
+     "9",
+     "6",
+     "8",
+     "5"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "√25 nechaga teng?",
+    "options": [
+     "12,5",
+     "5",
+     "25",
+     "6"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "3x = 21 bo'lsa, x = ?",
+    "options": [
+     "7",
+     "63",
+     "18",
+     "6"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "0,5 + 0,25 nechaga teng?",
+    "options": [
+     "1",
+     "0,30",
+     "0,55",
+     "0,75"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kvadratning tomoni 4 cm. Yuzi qancha?",
+    "options": [
+     "20 cm²",
+     "8 cm²",
+     "16 cm²",
+     "12 cm²"
+    ],
+    "answer": 2
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "x² − 5x + 6 = 0 tenglamaning ildizlari?",
+    "options": [
+     "−2 va −3",
+     "2 va 3",
+     "−1 va 6",
+     "1 va 6"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "(x − 3)² nimaga teng?",
+    "options": [
+     "x² + 9",
+     "x² − 9",
+     "x² − 3x + 9",
+     "x² − 6x + 9"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "2(x − 1) = x + 4 bo'lsa, x = ?",
+    "options": [
+     "5",
+     "6",
+     "2",
+     "3"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "log₂ 8 nechaga teng?",
+    "options": [
+     "3",
+     "16",
+     "2",
+     "4"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Arifmetik progressiya: 3, 7, 11, ... 10-hadi?",
+    "options": [
+     "35",
+     "43",
+     "39",
+     "40"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "y = 2x − 4 funksiya Ox o'qini qaysi nuqtada kesadi?",
+    "options": [
+     "x = −4",
+     "x = 4",
+     "x = −2",
+     "x = 2"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "80 ning 25 foizi qancha?",
+    "options": [
+     "16",
+     "25",
+     "40",
+     "20"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "5⁰ + 5¹ nechaga teng?",
+    "options": [
+     "5",
+     "10",
+     "6",
+     "1"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "(−7)² nechaga teng?",
+    "options": [
+     "−49",
+     "14",
+     "49",
+     "−14"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "3x − 2 > 7 tengsizlik yechimi?",
+    "options": [
+     "x < 3",
+     "x > 5/3",
+     "x > 3",
+     "x < 5/3"
+    ],
+    "answer": 2
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "x² − 4x + 4 = 0 tenglamaning ildizi?",
+    "options": [
+     "4",
+     "−2",
+     "0",
+     "2"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "x² + px + 12 = 0 ildizlaridan biri 3 bo'lsa, p = ?",
+    "options": [
+     "7",
+     "4",
+     "−4",
+     "−7"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "log₃ 81 − log₃ 9 nechaga teng?",
+    "options": [
+     "9",
+     "2",
+     "4",
+     "72"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "sin 30° nechaga teng?",
+    "options": [
+     "1/2",
+     "1",
+     "√2/2",
+     "√3/2"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Geometrik progressiya: 2, 6, 18, ... 5-hadi?",
+    "options": [
+     "162",
+     "486",
+     "108",
+     "54"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "f(x) = x³ funksiyaning hosilasi?",
+    "options": [
+     "x⁴/4",
+     "3x²",
+     "3x",
+     "x²"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "2^(x+1) = 32 bo'lsa, x = ?",
+    "options": [
+     "4",
+     "16",
+     "6",
+     "5"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "x² − 9 < 0 tengsizlik yechimi?",
+    "options": [
+     "x < −3",
+     "x > 3",
+     "x < 3",
+     "−3 < x < 3"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "cos 180° nechaga teng?",
+    "options": [
+     "1",
+     "0",
+     "−1",
+     "1/2"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "x + y = 10 va x − y = 4 bo'lsa, x · y = ?",
+    "options": [
+     "21",
+     "16",
+     "24",
+     "40"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Ingliz tili": {
+  "Boshlang'ich": [
+   {
+    "q": "I ___ from Uzbekistan.",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "She ___ two brothers.",
+    "options": [
+     "is have",
+     "have",
+     "having",
+     "has"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "___ is your name?",
+    "options": [
+     "Who",
+     "Where",
+     "What",
+     "When"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "This is ___ apple.",
+    "options": [
+     "an",
+     "a",
+     "some",
+     "the two"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The plural of \"child\" is ___.",
+    "options": [
+     "childrens",
+     "children",
+     "childes",
+     "childs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "We ___ TV now.",
+    "options": [
+     "watch",
+     "watched",
+     "watches",
+     "are watching"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "He ___ swim very well.",
+    "options": [
+     "cans",
+     "can",
+     "is can",
+     "to can"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The book is ___ the table.",
+    "options": [
+     "to",
+     "at",
+     "of",
+     "on"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "My father's sister is my ___.",
+    "options": [
+     "cousin",
+     "aunt",
+     "niece",
+     "uncle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "They ___ at home yesterday.",
+    "options": [
+     "was",
+     "be",
+     "were",
+     "are"
+    ],
+    "answer": 2
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "I have ___ seen this film.",
+    "options": [
+     "yet",
+     "ago",
+     "since",
+     "already"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "She ___ here since 2019.",
+    "options": [
+     "is working",
+     "works",
+     "worked",
+     "has worked"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "If it rains, we ___ at home.",
+    "options": [
+     "would stay",
+     "will stay",
+     "stays",
+     "stayed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "This house ___ in 1990.",
+    "options": [
+     "was built",
+     "is building",
+     "has build",
+     "built"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He asked me where I ___.",
+    "options": [
+     "lived",
+     "do live",
+     "am live",
+     "living"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I'm interested ___ history.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ smoke here. It's forbidden.",
+    "options": [
+     "needn't",
+     "might",
+     "mustn't",
+     "don't have to"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "The ___ you study, the better.",
+    "options": [
+     "many",
+     "much",
+     "most",
+     "more"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When I arrived, they ___ dinner.",
+    "options": [
+     "have",
+     "has had",
+     "were having",
+     "are having"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "I enjoy ___ books.",
+    "options": [
+     "reading",
+     "to read",
+     "reads",
+     "read"
+    ],
+    "answer": 0
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "If I ___ rich, I would travel the world.",
+    "options": [
+     "will be",
+     "were",
+     "have been",
+     "am"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "If she had studied, she ___ the exam.",
+    "options": [
+     "would pass",
+     "had passed",
+     "will pass",
+     "would have passed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "By next June, I ___ my studies.",
+    "options": [
+     "will have finished",
+     "have finished",
+     "am finishing",
+     "will finish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Hardly ___ arrived when it started to rain.",
+    "options": [
+     "did we",
+     "had we",
+     "we have",
+     "we had"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "I wish I ___ harder last year.",
+    "options": [
+     "would work",
+     "had worked",
+     "worked",
+     "have worked"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "He suggested ___ a taxi.",
+    "options": [
+     "take",
+     "taking",
+     "to take",
+     "took"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The man ___ car was stolen called the police.",
+    "options": [
+     "whom",
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "She is used to ___ early.",
+    "options": [
+     "getting up",
+     "got up",
+     "get up",
+     "gets up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Not only ___ late, but he also forgot the documents.",
+    "options": [
+     "did he be",
+     "he is",
+     "was he",
+     "he was"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "I'd rather you ___ now.",
+    "options": [
+     "left",
+     "will leave",
+     "leave",
+     "to leave"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Biologiya": {
+  "Boshlang'ich": [
+   {
+    "q": "Tirik organizmlarning eng kichik tuzilish birligi nima?",
+    "options": [
+     "Molekula",
+     "Hujayra",
+     "A'zo",
+     "To'qima"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Odamning nafas olish a'zosi qaysi?",
+    "options": [
+     "Jigar",
+     "Buyrak",
+     "Taloq",
+     "O'pka"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Qonni haydovchi a'zo qaysi?",
+    "options": [
+     "Oshqozon",
+     "Yurak",
+     "Miya",
+     "O'pka"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Fotosintezda qaysi gaz ajraladi?",
+    "options": [
+     "Vodorod",
+     "Azot",
+     "Kislorod",
+     "Karbonat angidrid"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "O'simlikning suvni so'rib oluvchi a'zosi qaysi?",
+    "options": [
+     "Barg",
+     "Meva",
+     "Ildiz",
+     "Gul"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Qaysi hayvon sutemizuvchi?",
+    "options": [
+     "Akula",
+     "Kit",
+     "Baqa",
+     "Ilon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Qonning qizil rangini nima beradi?",
+    "options": [
+     "Melanin",
+     "Insulin",
+     "Xlorofill",
+     "Gemoglobin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Barglarning yashil rangini nima beradi?",
+    "options": [
+     "Kraxmal",
+     "Xlorofill",
+     "Gemoglobin",
+     "Karotin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Quyidagilardan qaysi biri zamburug'?",
+    "options": [
+     "Qirqquloq",
+     "Qo'ziqorin",
+     "Suvo'ti",
+     "Yo'sin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Odamning eng katta a'zosi qaysi?",
+    "options": [
+     "Teri",
+     "O'pka",
+     "Miya",
+     "Jigar"
+    ],
+    "answer": 0
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "Oqsillar nimadan tuzilgan?",
+    "options": [
+     "Aminokislotalardan",
+     "Yog' kislotalaridan",
+     "Glyukozadan",
+     "Nukleotidlardan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Oqsil sintezi qayerda boradi?",
+    "options": [
+     "Ribosomada",
+     "Vakuolada",
+     "Yadrochada faqat",
+     "Lizosomada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Bakteriya hujayrasida nima yo'q?",
+    "options": [
+     "Membrana",
+     "Ribosoma",
+     "Shakllangan yadro",
+     "Sitoplazma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Jinsiy hujayralar hosil bo'ladigan bo'linish qaysi?",
+    "options": [
+     "Mitoz",
+     "Meyoz",
+     "Amitoz",
+     "Kurtaklanish"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Odam jinsiy hujayrasida nechta xromosoma bor?",
+    "options": [
+     "23",
+     "44",
+     "46",
+     "48"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Universal donor qaysi qon guruhi?",
+    "options": [
+     "I (0)",
+     "III (B)",
+     "II (A)",
+     "IV (AB)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qaysi vitamin yetishmasa singa kasalligi rivojlanadi?",
+    "options": [
+     "C",
+     "B12",
+     "D",
+     "A"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Irsiyat qonunlarini kim kashf etgan?",
+    "options": [
+     "Guk",
+     "Mendel",
+     "Darvin",
+     "Paster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nerv sistemasining asosiy hujayrasi qaysi?",
+    "options": [
+     "Osteotsit",
+     "Nefron",
+     "Eritrotsit",
+     "Neyron"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Buyrakning tuzilish va ish birligi nima?",
+    "options": [
+     "Vorsinka",
+     "Neyron",
+     "Alveola",
+     "Nefron"
+    ],
+    "answer": 3
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "DNKda adeninga qaysi azotli asos komplementar?",
+    "options": [
+     "Timin",
+     "Guanin",
+     "Uratsil",
+     "Sitozin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "RNKda timin o'rnida qaysi asos bo'ladi?",
+    "options": [
+     "Uratsil",
+     "Sitozin",
+     "Adenin",
+     "Guanin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "DNKda A = 30 % bo'lsa, G necha foiz?",
+    "options": [
+     "40 %",
+     "70 %",
+     "20 %",
+     "30 %"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Aa × Aa chatishtirishda fenotip bo'yicha nisbat (to'liq dominantlik)?",
+    "options": [
+     "1:2:1",
+     "3:1",
+     "1:1",
+     "9:3:3:1"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Krebs sikli qayerda boradi?",
+    "options": [
+     "Xloroplastda",
+     "Ribosomada",
+     "Mitoxondriyada",
+     "Yadroda"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Fotosintezning yorug'lik bosqichi qayerda boradi?",
+    "options": [
+     "Sitoplazmada",
+     "Stromada",
+     "Mitoxondriyada",
+     "Tilakoidlarda"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Bir molekula glyukozaning to'liq parchalanishida darslik bo'yicha nechta ATF hosil bo'ladi?",
+    "options": [
+     "54",
+     "38",
+     "18",
+     "2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Transkripsiya jarayonida nima hosil bo'ladi?",
+    "options": [
+     "RNK",
+     "Lipid",
+     "DNK",
+     "Oqsil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Daun sindromi qaysi xromosomaning ortiqligi bilan bog'liq?",
+    "options": [
+     "21",
+     "13",
+     "23",
+     "18"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tabiiy tanlanish nazariyasining asoschisi kim?",
+    "options": [
+     "Mendel",
+     "Darvin",
+     "Lamark",
+     "Linney"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Kimyo": {
+  "Boshlang'ich": [
+   {
+    "q": "Vodorodning belgisi qaysi?",
+    "options": [
+     "H",
+     "Hg",
+     "V",
+     "He"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Uglerodning belgisi qaysi?",
+    "options": [
+     "Cu",
+     "Ca",
+     "C",
+     "U"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Suv molekulasida nechta vodorod atomi bor?",
+    "options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Karbonat angidrid formulasi qaysi?",
+    "options": [
+     "CO₂",
+     "C₂O",
+     "CO",
+     "H₂CO₃"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qaysi biri metall?",
+    "options": [
+     "Azot",
+     "Alyuminiy",
+     "Fosfor",
+     "Oltingugurt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kumushning belgisi qaysi?",
+    "options": [
+     "Ag",
+     "Au",
+     "As",
+     "Ar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lakmus kislotada qaysi rangga kiradi?",
+    "options": [
+     "Ko'k",
+     "Yashil",
+     "Qizil",
+     "Sariq"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Nafas olishda qaysi gaz zarur?",
+    "options": [
+     "Azot",
+     "Vodorod",
+     "Kislorod",
+     "Geliy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Atom yadrosida qaysi zarrachalar bor?",
+    "options": [
+     "Elektron va neytron",
+     "Proton va neytron",
+     "Faqat elektron",
+     "Elektron va proton"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Olmos qaysi elementdan tashkil topgan?",
+    "options": [
+     "Kremniy",
+     "Uglerod",
+     "Kislorod",
+     "Kalsiy"
+    ],
+    "answer": 1
+   }
+  ],
+  "O'rta": [
+   {
+    "q": "Suvning molyar massasi qancha?",
+    "options": [
+     "20 g/mol",
+     "18 g/mol",
+     "16 g/mol",
+     "2 g/mol"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Sulfat kislota formulasi qaysi?",
+    "options": [
+     "HNO₃",
+     "H₃PO₄",
+     "H₂SO₄",
+     "H₂SO₃"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Kislota va asos reaksiyasi nima deyiladi?",
+    "options": [
+     "Neytrallanish",
+     "Parchalanish",
+     "Gidroliz",
+     "Elektroliz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Natriyning tartib raqami nechaga teng?",
+    "options": [
+     "19",
+     "12",
+     "11",
+     "23"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Normal sharoitda 1 mol gaz qancha hajm egallaydi?",
+    "options": [
+     "44,8 l",
+     "22,4 l",
+     "11,2 l",
+     "1 l"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Avogadro soni taxminan qancha?",
+    "options": [
+     "6,02·10²³",
+     "9,8·10²³",
+     "6,02·10¹⁹",
+     "3,14·10²³"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "CaO qaysi sinfga kiradi?",
+    "options": [
+     "Asos",
+     "Asosli oksid",
+     "Tuz",
+     "Kislotali oksid"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "NaOH qaysi sinfga kiradi?",
+    "options": [
+     "Tuz",
+     "Oksid",
+     "Kislota",
+     "Asos"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Metan formulasi qaysi?",
+    "options": [
+     "C₂H₆",
+     "C₂H₄",
+     "CH₄",
+     "C₂H₂"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Elektron qanday zaryadga ega?",
+    "options": [
+     "Neytral",
+     "Manfiy",
+     "O'zgaruvchan",
+     "Musbat"
+    ],
+    "answer": 1
+   }
+  ],
+  "Yuqori": [
+   {
+    "q": "KMnO₄ da marganesning oksidlanish darajasi?",
+    "options": [
+     "+2",
+     "+7",
+     "+6",
+     "+4"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "H₂SO₄ da oltingugurtning oksidlanish darajasi?",
+    "options": [
+     "+4",
+     "−2",
+     "+6",
+     "+2"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "44 g CO₂ necha mol?",
+    "options": [
+     "2",
+     "0,5",
+     "1",
+     "44"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "2H₂ + O₂ = 2H₂O. 4 mol H₂ uchun necha mol O₂ kerak?",
+    "options": [
+     "2",
+     "4",
+     "1",
+     "8"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Alkenlarning umumiy formulasi qaysi?",
+    "options": [
+     "CnH2n−6",
+     "CnH2n",
+     "CnH2n+2",
+     "CnH2n−2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Etil spirtining formulasi qaysi?",
+    "options": [
+     "CH₃OH",
+     "C₃H₇OH",
+     "CH₃COOH",
+     "C₂H₅OH"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Oksidlanishda atom nima qiladi?",
+    "options": [
+     "Neytron beradi",
+     "Elektron oladi",
+     "Elektron beradi",
+     "Proton oladi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "pH = 3 eritmada [H⁺] qancha?",
+    "options": [
+     "3 mol/l",
+     "10⁻¹¹ mol/l",
+     "10³ mol/l",
+     "10⁻³ mol/l"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Ishqoriy metallar davriy jadvalning qaysi guruhida?",
+    "options": [
+     "VII",
+     "VIII",
+     "II",
+     "I"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Benzol formulasi qaysi?",
+    "options": [
+     "C₆H₆",
+     "C₆H₁₄",
+     "C₅H₁₀",
+     "C₆H₁₂"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

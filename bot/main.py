@@ -18,6 +18,9 @@ BASE = Path(__file__).parent
 WEBAPP = BASE.parent / "webapp"
 QUESTIONS = json.loads((BASE / "questions.json").read_text(encoding="utf-8"))
 
+LEVEL_QUESTIONS = json.loads((BASE / "level_questions.json").read_text(encoding="utf-8"))
+LEVELS = ["Boshlang'ich", "O'rta", "Yuqori"]
+
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID")
 DATABASE_URL = os.getenv("DATABASE_URL")
@@ -90,12 +93,20 @@ def script():
     return FileResponse(WEBAPP / "app.js", media_type="text/javascript")
 
 
+def find_questions(subject: str, level: str | None):
+    """level berilmasa daraja aniqlash testi, berilsa shu darajaga mos test."""
+    if level:
+        return LEVEL_QUESTIONS.get(subject, {}).get(level)
+    return QUESTIONS.get(subject)
+
+
 @app.get("/api/questions")
-def questions(subject: str):
-    if not QUESTIONS.get(subject):
+def questions(subject: str, level: str | None = None):
+    items = find_questions(subject, level)
+    if not items:
         raise HTTPException(404, "Bu fan bo'yicha savollar hali yo'q")
     # To'g'ri javoblar brauzerga yuborilmaydi.
-    return [{"q": item["q"], "options": item["options"]} for item in QUESTIONS[subject]]
+    return [{"q": item["q"], "options": item["options"]} for item in items]
 
 
 class Submission(BaseModel):
@@ -104,16 +115,22 @@ class Submission(BaseModel):
     phone: str = Field(min_length=7, max_length=30)
     subject: str
     answers: list[int]
+    level: str | None = None
     init_data: str = ""
 
 
 def grade(data: Submission):
-    items = QUESTIONS.get(data.subject)
+    items = find_questions(data.subject, data.level)
     if not items or len(data.answers) != len(items):
         raise HTTPException(400, "Barcha savollarga javob bering")
     score = sum(a == item["answer"] for a, item in zip(data.answers, items))
     percent = score * 100 // len(items)
-    level = "Boshlang'ich" if percent < 40 else "O'rta" if percent < 75 else "Yuqori"
+    if data.level:
+        # Darajaga mos testda: 75%+ bo'lsa yuqoriga, 40% dan past bo'lsa pastga.
+        step = 1 if percent >= 75 else -1 if percent < 40 else 0
+        level = LEVELS[max(0, min(LEVELS.index(data.level) + step, len(LEVELS) - 1))]
+    else:
+        level = LEVELS[0 if percent < 40 else 1 if percent < 75 else 2]
     return items, score, level
 
 
@@ -149,7 +166,8 @@ async def send(data: Submission):
         try:
             await app.state.bot.send_message(ADMIN_CHAT_ID, (
                 f"Yangi natija\n{data.first_name} {data.last_name}\n{data.phone}\n"
-                f"{data.subject}: {score}/{len(items)} ({level})"))
+                f"{data.subject}: {score}/{len(items)} ({level})"
+                + (f"\nTest darajasi: {data.level}" if data.level else "")))
         except Exception:
             log.exception("Adminga yuborib bo'lmadi")
             raise HTTPException(502, "Yuborib bo'lmadi, qayta urinib ko'ring")
