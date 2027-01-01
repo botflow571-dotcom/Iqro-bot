@@ -4,55 +4,115 @@ if (tg) tg.ready();
 const $ = (id) => document.getElementById(id);
 const quiz = $("quiz");
 
-function show(text) {
-  const p = document.createElement("p");
-  p.textContent = text;
-  quiz.replaceChildren(p);
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
 }
 
-async function request(url, options) {
-  const res = await fetch(url, options);
+function show(text) {
+  quiz.replaceChildren(el("div", { className: "card message", textContent: text }));
+}
+
+async function post(url, data) {
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
   const body = await res.json();
   if (!res.ok) throw new Error(typeof body.detail === "string" ? body.detail : "Ma'lumotlarni tekshiring");
   return body;
 }
 
+function restart() {
+  quiz.replaceChildren();
+  $("start").hidden = false;
+  window.scrollTo({ top: 0 });
+}
+
+function showResult(questions, submission, result) {
+  const number = el("span", { textContent: `${result.score}/${result.total}` });
+  const ring = el("div", { className: "ring" }, number);
+  ring.style.setProperty("--p", (result.score * 100) / result.total);
+
+  const status = el("p", { textContent: "Natijangizni adminga yuborasizmi?" });
+  const send = el("button", { type: "button", textContent: "Adminga yuborish" });
+  const skip = el("button", { type: "button", className: "plain", textContent: "Yubormaslik" });
+  const again = el("button", { type: "button", className: "plain", textContent: "Yana test yechish", hidden: true });
+  again.onclick = restart;
+
+  const done = (text) => {
+    status.textContent = text;
+    send.hidden = skip.hidden = true;
+    again.hidden = false;
+  };
+  skip.onclick = () => done("Natija yuborilmadi.");
+  send.onclick = async () => {
+    send.disabled = skip.disabled = true;
+    status.textContent = "Yuborilmoqda...";
+    try {
+      await post("/api/send", submission);
+      done("Natijangiz adminga yuborildi.");
+    } catch (error) {
+      send.disabled = skip.disabled = false;
+      status.textContent = error.message;
+    }
+  };
+
+  const review = result.review.map((item, i) => {
+    const card = el(
+      "div",
+      { className: item.correct ? "card review" : "card review wrong" },
+      el("strong", { textContent: `${i + 1}. ${questions[i].q}` }),
+      el("p", { textContent: item.correct ? `To'g'ri: ${item.right_answer}` : `Xato. To'g'ri javob: ${item.right_answer}` }),
+    );
+    card.style.animationDelay = `${0.1 + i * 0.07}s`;
+    return card;
+  });
+
+  quiz.replaceChildren(
+    el("div", { className: "card result" }, ring, el("h2", { textContent: `Darajangiz: ${result.level}` }), status, send, skip, again),
+    ...review,
+  );
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 function render(questions, student) {
-  const form = document.createElement("form");
+  const bar = el("div", { className: "bar" });
+  const form = el("form", {}, el("div", { className: "progress" }, bar));
   questions.forEach((item, i) => {
-    const set = document.createElement("fieldset");
-    const legend = document.createElement("legend");
-    legend.textContent = `${i + 1}. ${item.q}`;
-    set.append(legend);
+    const set = el("fieldset", {}, el("legend", { textContent: `${i + 1}. ${item.q}` }));
+    set.style.animationDelay = `${i * 0.07}s`;
     item.options.forEach((option, j) => {
-      const label = document.createElement("label");
-      const radio = document.createElement("input");
-      Object.assign(radio, { type: "radio", name: `q${i}`, value: j, required: true });
-      label.append(radio, ` ${option}`);
-      set.append(label);
+      const radio = el("input", { type: "radio", name: `q${i}`, value: j, required: true });
+      set.append(el("label", {}, radio, el("span", { textContent: option })));
     });
     form.append(set);
   });
-  const button = document.createElement("button");
-  button.textContent = "Yakunlash";
+  const button = el("button", { textContent: "Yakunlash" });
   form.append(button);
+  form.onchange = () => {
+    bar.style.width = `${(form.querySelectorAll("input:checked").length * 100) / questions.length}%`;
+  };
   form.onsubmit = async (event) => {
     event.preventDefault();
     button.disabled = true;
-    const answers = questions.map((_, i) => Number(form.elements[`q${i}`].value));
+    const submission = {
+      ...student,
+      answers: questions.map((_, i) => Number(form.elements[`q${i}`].value)),
+      init_data: tg ? tg.initData : "",
+    };
     try {
-      const result = await request("/api/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...student, answers, init_data: tg ? tg.initData : "" }),
-      });
-      show(`Natija: ${result.score}/${result.total}. Darajangiz: ${result.level}`);
+      showResult(questions, submission, await post("/api/submit", submission));
     } catch (error) {
       button.disabled = false;
       alert(error.message);
     }
   };
+  $("start").hidden = true;
   quiz.replaceChildren(form);
+  window.scrollTo({ top: 0 });
 }
 
 $("nextBtn").onclick = async () => {
@@ -67,7 +127,10 @@ $("nextBtn").onclick = async () => {
     return;
   }
   try {
-    render(await request(`/api/questions?subject=${encodeURIComponent(student.subject)}`), student);
+    const res = await fetch(`/api/questions?subject=${encodeURIComponent(student.subject)}`);
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.detail);
+    render(body, student);
   } catch (error) {
     show(error.message);
   }
