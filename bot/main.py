@@ -1,33 +1,141 @@
-<!DOCTYPE html>
-<html lang="uz">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darajani aniqlash</title>
-  <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <style>
-    body { font-family: Arial, sans-serif; padding: 16px; }
-    input, select, button { width: 100%; padding: 10px; margin: 8px 0; font-size: 16px; }
-  </style>
-</head>
-<body>
-  <h3>O‘quv markazi — Darajani aniqlash</h3>
-  <input id="firstName" placeholder="Ism" />
-  <input id="lastName" placeholder="Familiya" />
-  <input id="phone" placeholder="Telefon raqam (+998...)" />
-  <select id="subject">
-    <option>O'zbekiston tarixi</option>
-    <option>Jahon tarixi</option>
-    <option>Ona tili</option>
-    <option>Fizika</option>
-    <option>Algebra</option>
-    <option>Ingliz tili</option>
-    <option>Biologiya</option>
-    <option>Kimyo</option>
-  </select>
-  <button id="nextBtn">Testni boshlash</button>
-  <div id="quiz"></div>
+import asyncio
+import html
+import json
+import logging
+import os
+from contextlib import asynccontextmanager
+from pathlib import Path
 
-  <script src="app.js"></script>
-</body>
-</html>
+import asyncpg
+from aiogram import Bot, Dispatcher
+from aiogram.filters import CommandStart
+from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message, WebAppInfo
+from aiogram.utils.web_app import safe_parse_webapp_init_data
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from pydantic import BaseModel, Field
+
+BASE = Path(__file__).parent
+WEBAPP = BASE.parent / "webapp"
+QUESTIONS = json.loads((BASE / "questions.json").read_text(encoding="utf-8"))
+
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID")
+DATABASE_URL = os.getenv("DATABASE_URL")
+DOMAIN = os.getenv("RAILWAY_PUBLIC_DOMAIN")
+WEBAPP_URL = os.getenv("WEBAPP_URL") or (f"https://{DOMAIN}" if DOMAIN else None)
+
+logging.basicConfig(level=logging.INFO)
+log = logging.getLogger("iqro")
+dp = Dispatcher()
+
+
+@dp.message(CommandStart())
+async def start(message: Message):
+    if not WEBAPP_URL:
+        await message.answer("Test sahifasi hali sozlanmagan.")
+        return
+    keyboard = InlineKeyboardMarkup(inline_keyboard=[[
+        InlineKeyboardButton(text="Testni boshlash", web_app=WebAppInfo(url=WEBAPP_URL))
+    ]])
+    await message.answer("Assalomu alaykum! Darajangizni aniqlash uchun testni boshlang.",
+                         reply_markup=keyboard)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    app.state.db = None
+    if DATABASE_URL:
+        app.state.db = await asyncpg.create_pool(DATABASE_URL)
+        await app.state.db.execute("""
+            CREATE TABLE IF NOT EXISTS results (
+                id SERIAL PRIMARY KEY,
+                telegram_id BIGINT NOT NULL,
+                first_name TEXT NOT NULL,
+                last_name TEXT NOT NULL,
+                phone TEXT NOT NULL,
+                subject TEXT NOT NULL,
+                score INT NOT NULL,
+                total INT NOT NULL,
+                level TEXT NOT NULL,
+                created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+            )""")
+    bot = polling = None
+    if BOT_TOKEN:
+        bot = Bot(BOT_TOKEN)
+        polling = asyncio.create_task(dp.start_polling(bot, handle_signals=False))
+        polling.add_done_callback(
+            lambda t: not t.cancelled() and t.exception() and log.error("Bot to'xtadi: %s", t.exception()))
+    else:
+        log.warning("BOT_TOKEN yo'q: faqat test sahifasi ishlaydi")
+    app.state.bot = bot
+    yield
+    if polling:
+        polling.cancel()
+        await asyncio.gather(polling, return_exceptions=True)
+        await bot.session.close()
+    if app.state.db:
+        await app.state.db.close()
+
+
+app = FastAPI(lifespan=lifespan)
+
+
+@app.api_route("/", methods=["GET", "HEAD"])
+def index():
+    return FileResponse(WEBAPP / "index.html")
+
+
+@app.get("/app.js")
+def script():
+    return FileResponse(WEBAPP / "app.js", media_type="text/javascript")
+
+
+@app.get("/api/questions")
+def questions(subject: str):
+    if not QUESTIONS.get(subject):
+        raise HTTPException(404, "Bu fan bo'yicha savollar hali yo'q")
+    # To'g'ri javoblar brauzerga yuborilmaydi.
+    return [{"q": item["q"], "options": item["options"]} for item in QUESTIONS[subject]]
+
+
+class Submission(BaseModel):
+    first_name: str = Field(min_length=1, max_length=100)
+    last_name: str = Field(min_length=1, max_length=100)
+    phone: str = Field(min_length=7, max_length=30)
+    subject: str
+    answers: list[int]
+    init_data: str = ""
+
+
+@app.post("/api/submit")
+async def submit(data: Submission):
+    items = QUESTIONS.get(data.subject)
+    if not items or len(data.answers) != len(items):
+        raise HTTPException(400, "Barcha savollarga javob bering")
+    score = sum(a == item["answer"] for a, item in zip(data.answers, items))
+    percent = score * 100 // len(items)
+    level = "Boshlang'ich" if percent < 40 else "O'rta" if percent < 75 else "Yuqori"
+
+    # Natija faqat Telegram ichidan kelgan bo'lsa saqlanadi va adminga yuboriladi.
+    user = None
+    if BOT_TOKEN and data.init_data:
+        try:
+            user = safe_parse_webapp_init_data(BOT_TOKEN, data.init_data).user
+        except ValueError:
+            log.warning("Noto'g'ri init_data")
+    if user:
+        if app.state.db:
+            await app.state.db.execute(
+                "INSERT INTO results (telegram_id, first_name, last_name, phone, subject, score, total, level)"
+                " VALUES ($1, $2, $3, $4, $5, $6, $7, $8)",
+                user.id, data.first_name, data.last_name, data.phone, data.subject, score, len(items), level)
+        if ADMIN_CHAT_ID:
+            try:
+                await app.state.bot.send_message(ADMIN_CHAT_ID, html.escape(
+                    f"Yangi natija\n{data.first_name} {data.last_name}\n{data.phone}\n"
+                    f"{data.subject}: {score}/{len(items)} ({level})"), parse_mode="HTML")
+            except Exception:
+                log.exception("Adminga yuborib bo'lmadi")
+
+    return {"score": score, "total": len(items), "level": level}
