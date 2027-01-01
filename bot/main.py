@@ -1,5 +1,4 @@
 import asyncio
-import html
 import json
 import logging
 import os
@@ -108,34 +107,50 @@ class Submission(BaseModel):
     init_data: str = ""
 
 
-@app.post("/api/submit")
-async def submit(data: Submission):
+def grade(data: Submission):
     items = QUESTIONS.get(data.subject)
     if not items or len(data.answers) != len(items):
         raise HTTPException(400, "Barcha savollarga javob bering")
     score = sum(a == item["answer"] for a, item in zip(data.answers, items))
     percent = score * 100 // len(items)
     level = "Boshlang'ich" if percent < 40 else "O'rta" if percent < 75 else "Yuqori"
+    return items, score, level
 
-    # Natija faqat Telegram ichidan kelgan bo'lsa saqlanadi va adminga yuboriladi.
+
+@app.post("/api/submit")
+def submit(data: Submission):
+    """Natijani faqat foydalanuvchiga ko'rsatadi, hech qayerga yubormaydi."""
+    items, score, level = grade(data)
+    review = [{"correct": a == item["answer"], "right_answer": item["options"][item["answer"]]}
+              for a, item in zip(data.answers, items)]
+    return {"score": score, "total": len(items), "level": level, "review": review}
+
+
+@app.post("/api/send")
+async def send(data: Submission):
+    """Foydalanuvchi o'zi xohlaganda natijani adminga yuboradi."""
+    items, score, level = grade(data)
     user = None
     if BOT_TOKEN and data.init_data:
         try:
             user = safe_parse_webapp_init_data(BOT_TOKEN, data.init_data).user
         except ValueError:
             log.warning("Noto'g'ri init_data")
-    if user:
-        if app.state.db:
-            await app.state.db.execute(
-                "INSERT INTO results (telegram_id, first_name, last_name, phone, subject, score, total, level)"
-                " VALUES ($1, $2, $3, $4, $5, $6, $7, $8)",
-                user.id, data.first_name, data.last_name, data.phone, data.subject, score, len(items), level)
-        if ADMIN_CHAT_ID:
-            try:
-                await app.state.bot.send_message(ADMIN_CHAT_ID, html.escape(
-                    f"Yangi natija\n{data.first_name} {data.last_name}\n{data.phone}\n"
-                    f"{data.subject}: {score}/{len(items)} ({level})"), parse_mode="HTML")
-            except Exception:
-                log.exception("Adminga yuborib bo'lmadi")
-
-    return {"score": score, "total": len(items), "level": level}
+    if not user:
+        raise HTTPException(403, "Yuborish uchun testni Telegram bot orqali oching")
+    if not ADMIN_CHAT_ID and not app.state.db:
+        raise HTTPException(503, "Admin hali sozlanmagan")
+    if app.state.db:
+        await app.state.db.execute(
+            "INSERT INTO results (telegram_id, first_name, last_name, phone, subject, score, total, level)"
+            " VALUES ($1, $2, $3, $4, $5, $6, $7, $8)",
+            user.id, data.first_name, data.last_name, data.phone, data.subject, score, len(items), level)
+    if ADMIN_CHAT_ID:
+        try:
+            await app.state.bot.send_message(ADMIN_CHAT_ID, (
+                f"Yangi natija\n{data.first_name} {data.last_name}\n{data.phone}\n"
+                f"{data.subject}: {score}/{len(items)} ({level})"))
+        except Exception:
+            log.exception("Adminga yuborib bo'lmadi")
+            raise HTTPException(502, "Yuborib bo'lmadi, qayta urinib ko'ring")
+    return {"sent": True}

@@ -29,6 +29,76 @@
         "Toshkent"
       ],
       "answer": 1
+    },
+    {
+      "q": "O'zbekiston Respublikasi Konstitutsiyasi birinchi marta qachon qabul qilingan?",
+      "options": [
+        "1991-yil 31-avgust",
+        "1992-yil 8-dekabr",
+        "1990-yil 20-iyun",
+        "1993-yil 1-sentabr"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Mirzo Ulug'bek rasadxonasi qaysi shaharda qurilgan?",
+      "options": [
+        "Samarqand",
+        "Buxoro",
+        "Xiva",
+        "Shahrisabz"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Zahiriddin Muhammad Bobur qayerda tug'ilgan?",
+      "options": [
+        "Samarqand",
+        "Toshkent",
+        "Andijon",
+        "Kobul"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jaloliddin Manguberdi kimlarga qarshi kurashgan?",
+      "options": [
+        "Arablarga",
+        "Mo'g'ullarga",
+        "Ruslarga",
+        "Yunonlarga"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "To'maris qaysi qabilalarning malikasi bo'lgan?",
+      "options": [
+        "Massagetlar",
+        "Sug'diylar",
+        "Baqtriyaliklar",
+        "Xorazmliklar"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "O'zbekistonning milliy valyutasi \"so'm\" qaysi yilda to'liq muomalaga kiritilgan?",
+      "options": [
+        "1991",
+        "1992",
+        "1994",
+        "1996"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Amir Temur qayerda tug'ilgan?",
+      "options": [
+        "Xo'ja Ilg'or qishlog'i",
+        "Samarqand shahri",
+        "O'tror shahri",
+        "Termiz shahri"
+      ],
+      "answer": 0
     }
   ],
   "Jahon tarixi": [
@@ -59,6 +129,76 @@
         "1776",
         "1789",
         "1848"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "G'arbiy Rim imperiyasi qaysi yilda qulagan?",
+      "options": [
+        "395",
+        "476",
+        "800",
+        "1054"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Qadimgi Misr hukmdorlari qanday atalgan?",
+      "options": [
+        "Fir'avn",
+        "Imperator",
+        "Shoh",
+        "Xoqon"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Birinchi jahon urushi qaysi yillarda bo'lgan?",
+      "options": [
+        "1905–1907",
+        "1912–1916",
+        "1914–1918",
+        "1939–1945"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Olimpiya o'yinlari dastlab qayerda o'tkazilgan?",
+      "options": [
+        "Qadimgi Rimda",
+        "Qadimgi Yunonistonda",
+        "Qadimgi Misrda",
+        "Qadimgi Xitoyda"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Kitob bosish dastgohini Yevropada kim ixtiro qilgan?",
+      "options": [
+        "Gutenberg",
+        "Galiley",
+        "Nyuton",
+        "Leonardo da Vinchi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Buyuk Xitoy devori asosan nima maqsadda qurilgan?",
+      "options": [
+        "Savdo uchun",
+        "Suv toshqinidan saqlanish uchun",
+        "Ko'chmanchilar hujumidan himoyalanish uchun",
+        "Dehqonchilik uchun"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Inson birinchi marta Oyga qaysi yilda qadam qo'ygan?",
+      "options": [
+        "1957",
+        "1961",
+        "1969",
+        "1975"
       ],
       "answer": 2
     }
@@ -93,6 +233,76 @@
         "Suluv"
       ],
       "answer": 1
+    },
+    {
+      "q": "O'zbek lotin alifbosida \"sh\" nima?",
+      "options": [
+        "Harflar birikmasi",
+        "Tinish belgisi",
+        "So'z turkumi",
+        "Qo'shimcha"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "\"Yugurmoq\" so'zi qaysi turkumga kiradi?",
+      "options": [
+        "Ot",
+        "Fe'l",
+        "Sifat",
+        "Son"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "\"Besh\" so'zi qaysi turkumga kiradi?",
+      "options": [
+        "Olmosh",
+        "Ravish",
+        "Son",
+        "Sifat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Qaysi so'z olmosh?",
+      "options": [
+        "Men",
+        "Daraxt",
+        "Qizil",
+        "Tez"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "\"Katta\" so'zining sinonimi qaysi?",
+      "options": [
+        "Kichik",
+        "Ulkan",
+        "Past",
+        "Tor"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Darak gap oxiriga qaysi tinish belgisi qo'yiladi?",
+      "options": [
+        "So'roq belgisi",
+        "Vergul",
+        "Nuqta",
+        "Ikki nuqta"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "\"Kitoblar\" so'zidagi \"-lar\" qanday qo'shimcha?",
+      "options": [
+        "Ko'plik qo'shimchasi",
+        "Egalik qo'shimchasi",
+        "Kelishik qo'shimchasi",
+        "Zamon qo'shimchasi"
+      ],
+      "answer": 0
     }
   ],
   "Fizika": [
@@ -125,6 +335,76 @@
         "v = m·a"
       ],
       "answer": 1
+    },
+    {
+      "q": "Energiyaning o'lchov birligi nima?",
+      "options": [
+        "Nyuton",
+        "Joul",
+        "Vatt",
+        "Amper"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Tok kuchi qaysi asbob bilan o'lchanadi?",
+      "options": [
+        "Voltmetr",
+        "Barometr",
+        "Ampermetr",
+        "Termometr"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Om qonuni formulasi qaysi?",
+      "options": [
+        "I = U/R",
+        "I = U·R",
+        "U = I/R",
+        "R = U·I"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Yerda erkin tushish tezlanishi taxminan qancha?",
+      "options": [
+        "1,6 m/s²",
+        "9,8 m/s²",
+        "15 m/s²",
+        "98 m/s²"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quvvatning o'lchov birligi nima?",
+      "options": [
+        "Joul",
+        "Paskal",
+        "Vatt",
+        "Volt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Zichlik formulasi qaysi?",
+      "options": [
+        "ρ = m/V",
+        "ρ = m·V",
+        "ρ = V/m",
+        "ρ = F/S"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Normal bosimda suv necha gradus Selsiyda qaynaydi?",
+      "options": [
+        "0",
+        "50",
+        "100",
+        "273"
+      ],
+      "answer": 2
     }
   ],
   "Algebra": [
@@ -155,6 +435,76 @@
         "12",
         "13",
         "14"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "7 · 8 − 6 nechaga teng?",
+      "options": [
+        "14",
+        "50",
+        "56",
+        "62"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "x² = 49 tenglamaning musbat ildizi qaysi?",
+      "options": [
+        "7",
+        "9",
+        "24,5",
+        "14"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "3⁴ nechaga teng?",
+      "options": [
+        "12",
+        "64",
+        "81",
+        "27"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "200 ning 15 foizi nechaga teng?",
+      "options": [
+        "15",
+        "30",
+        "35",
+        "45"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "a² − b² nimaga teng?",
+      "options": [
+        "(a − b)(a + b)",
+        "(a − b)²",
+        "(a + b)²",
+        "a² + b²"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "5x − 10 = 0 bo'lsa, x nechaga teng?",
+      "options": [
+        "−2",
+        "0",
+        "2",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "1/2 + 1/4 nechaga teng?",
+      "options": [
+        "2/6",
+        "3/4",
+        "1/6",
+        "2/4"
       ],
       "answer": 1
     }
@@ -189,6 +539,76 @@
         "at"
       ],
       "answer": 1
+    },
+    {
+      "q": "They ___ football every Sunday.",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "is play"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "\"Book\" so'zining ko'plik shakli qaysi?",
+      "options": [
+        "bookes",
+        "books",
+        "bookies",
+        "book's"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "There ___ two cats in the room.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "\"Big\" so'zining qarama-qarshi ma'nosi qaysi?",
+      "options": [
+        "small",
+        "tall",
+        "long",
+        "heavy"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "He is ___ than his brother.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "I ___ to school yesterday.",
+      "options": [
+        "go",
+        "going",
+        "went",
+        "gone"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ you like tea?",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "answer": 0
     }
   ],
   "Biologiya": [
@@ -221,6 +641,76 @@
         "Neyronlar"
       ],
       "answer": 1
+    },
+    {
+      "q": "Odam yuragi necha kameradan iborat?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Irsiy axborot qaysi molekulada saqlanadi?",
+      "options": [
+        "DNK",
+        "ATF",
+        "Glyukoza",
+        "Gemoglobin"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "O'simliklar fotosintezda qaysi gazni yutadi?",
+      "options": [
+        "Kislorod",
+        "Karbonat angidrid",
+        "Azot",
+        "Vodorod"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nafas olish organi qaysi?",
+      "options": [
+        "Jigar",
+        "Buyrak",
+        "O'pka",
+        "Oshqozon"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Hujayraning \"energiya stansiyasi\" qaysi?",
+      "options": [
+        "Mitoxondriya",
+        "Yadro",
+        "Ribosoma",
+        "Vakuola"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quyidagilardan qaysi biri sutemizuvchi?",
+      "options": [
+        "Akula",
+        "Delfin",
+        "Timsoh",
+        "Pingvin"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Insulin qaysi a'zoda ishlab chiqariladi?",
+      "options": [
+        "Jigar",
+        "Taloq",
+        "Oshqozon osti bezi",
+        "Buyrak"
+      ],
+      "answer": 2
     }
   ],
   "Kimyo": [
@@ -253,6 +743,76 @@
         "14"
       ],
       "answer": 2
+    },
+    {
+      "q": "Kislorodning kimyoviy belgisi qaysi?",
+      "options": [
+        "O",
+        "K",
+        "Os",
+        "C"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Osh tuzining formulasi qaysi?",
+      "options": [
+        "KCl",
+        "NaCl",
+        "CaCO₃",
+        "HCl"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Davriy jadvaldagi birinchi element qaysi?",
+      "options": [
+        "Geliy",
+        "Litiy",
+        "Vodorod",
+        "Uglerod"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Oltinning kimyoviy belgisi qaysi?",
+      "options": [
+        "Au",
+        "Ag",
+        "Al",
+        "Cu"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Havoda eng ko'p uchraydigan gaz qaysi?",
+      "options": [
+        "Kislorod",
+        "Azot",
+        "Argon",
+        "Karbonat angidrid"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Davriy qonunni kim kashf etgan?",
+      "options": [
+        "Lavuazye",
+        "Dalton",
+        "Mendeleyev",
+        "Avogadro"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Kislotali muhitda pH qanday bo'ladi?",
+      "options": [
+        "7 dan kichik",
+        "7 ga teng",
+        "7 dan katta",
+        "14 ga teng"
+      ],
+      "answer": 0
     }
   ]
 }
